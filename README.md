@@ -86,7 +86,7 @@ Building scalable backend services, responsive web applications, and distributed
 - Microsoft Certified: Azure Administrator (AZ-104)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - Microsoft Certified: Azure AI Fundamentals (AI-900)
-- AI-103
+- Microsoft Certified: Azure AI & Agents Developer (AI-103)
 - Microsoft Certified: DevOps Engineer Expert (AZ-400)
 
 ## 📊 GitHub Stats
@@ -102,7 +102,7 @@ Building scalable backend services, responsive web applications, and distributed
 
 ## 📈 Achievements
 
-- Solved **150+ DSA problems** across coding platforms.
+- Solved **500+ DSA problems** across coding platforms.
 - LeetCode maximum rating: **1566**.
 - JEE Mains: **95.1 percentile** (Top 4.9%).
 - Achieved a score of **70** in the Geektrust AI interview.
@@ -118,8 +118,9 @@ August 2021 – May 2025
 ## 🤝 Connect With Me
 
 - **Email:** [mashapoguajay@gmail.com](mailto:mashapoguajay@gmail.com)
+ - **Phone:** [+91 97010 90493](tel:+919701090493)
 - **LinkedIn:** https://www.linkedin.com/in/ajaykumar31
-- **LeetCode:** [Add your LeetCode profile URL]
+- **LeetCode:** https://leetcode.com/u/mashapoguajay_124/
 
 ---
 
